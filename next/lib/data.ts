@@ -191,6 +191,7 @@ export const EDU_2026_DONE: EduLog[] = [
   { date: '10.29', org: '리스페이스', title: '기업 고객 초청 행사 강연' },
   { date: '10.21', org: '경기창조경제혁신센터', title: '창업가정신포럼 · AI 네이티브 컴퍼니를 만드는 방법' },
   { date: '10.17', org: '인텔', title: '인텔 AI 세미나 강연' },
+  { date: '10월', org: 'LG인화원', title: 'LG그룹 임원교육 EnDP · AI for Company' },
   { date: '09–10월', org: '한국엔젤투자협회', title: '강남구 초기창업자 AX 창업가 과정 · 6주' },
   { date: '09.17', org: '글로벌 스타트업 센터', title: '외국인 창업가 대상 AI 워크숍' },
   { date: '09.07·11', org: '고용노동부 미래내일 일경험', title: '리모트 인턴십 AI 활용력 특강 · 대학생 108명' },
