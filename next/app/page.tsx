@@ -262,7 +262,7 @@ export default function Home() {
               {liveRest.map((e) => <LiveRow key={e.date + e.org + e.title} e={e} />)}
             </ol>
           </details>
-          <p className="more-orgs">2026년 11월 19일 기준 · 일정이 확정된 건만 실었습니다.</p>
+          <p className="more-orgs">2026년 12월 1일 기준 · 일정이 확정된 건만 실었습니다.</p>
           <div className="edu-feature edu-feature-after reveal">
             {eduFeatured.map((e) => (
               <article className="edu-card" key={e.client + e.title}>
