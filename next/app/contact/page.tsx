@@ -4,7 +4,7 @@ import { ContactForm } from '@/components/ContactForm';
 
 export const metadata: Metadata = {
   title: '문의하기 - 영업일 1일 내 답변',
-  description: '기업 AI 교육·AX 구축·운영 문의. 영업일 1일 내 답변드리며, 30분 커피챗도 바로 예약할 수 있습니다.',
+  description: '기업 AI 교육·AX 구축·운영 문의. 영업일 1일 내 답변드립니다.',
   alternates: { canonical: '/contact' },
 };
 
