@@ -44,9 +44,9 @@ const PAINS = [
   },
 ];
 
-/* 기간은 공개된 값(상담 30분 · MVP 4~8주)만 적는다. 진단 기간은 과제마다 달라 숫자를 두지 않는다 */
+/* 기간은 공개된 값(답변 영업일 1일 · MVP 4~8주)만 적는다. 진단 기간은 과제마다 달라 숫자를 두지 않는다 */
 const STEPS = [
-  { no: '01', title: '무료 상담', dur: '30분', body: '지금의 AI 활용 수준과 시간이 가장 많이 새는 업무를 듣고, 교육과 구축 중 어디서 시작할지 정합니다.' },
+  { no: '01', title: '문의', dur: '영업일 1일 내 답변', body: '지금의 AI 활용 수준과 시간이 가장 많이 새는 업무를 남겨 주시면, 교육과 구축 중 어디서 시작할지 회신드립니다.' },
   { no: '02', title: '과제 진단', dur: '첫 과제 선정', body: '현업 인터뷰와 데이터 확인으로 효과가 가장 큰 첫 과제를 고르고, 범위와 일정을 확정합니다.' },
   { no: '03', title: '교육 · 구축', dur: 'MVP 4~8주', body: '직무별 교육으로 조직이 AI를 이해하게 하고, 첫 유스케이스를 현업이 쓰는 화면으로 배포합니다.' },
   { no: '04', title: '운영 · 확산', dur: '유지보수 · 확장', body: '안정화와 유지보수로 시스템을 지키고, 검증된 방식을 다음 부서와 과제로 넓힙니다.' },
@@ -102,7 +102,7 @@ export default function Home() {
             <strong>한 팀이 끝까지 맡습니다.</strong>
           </p>
           <div className="hero-cta reveal">
-            <Link className="btn btn-primary" href="/contact" data-cta-location="hero">30분 무료 상담</Link>
+            <Link className="btn btn-primary" href="/contact" data-cta-location="hero">문의하기</Link>
             {/* 라우트가 아니라 정적 파일이라 next/link 가 아닌 <a> 로 건다.
                 새 탭으로 여는 이유 — 8MB PDF 를 같은 탭에서 열면 사이트가 뷰어에 덮여
                 뒤로가기 말고는 돌아올 길이 없다. */}
@@ -280,11 +280,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* PROCESS — 상담 버튼을 누르기 전 '누르면 무슨 일이 생기는지'를 보여준다 */}
+      {/* PROCESS — 문의 버튼을 누르기 전 '누르면 무슨 일이 생기는지'를 보여준다 */}
       <section className="section" id="process">
         <div className="inner">
           <p className="overline reveal">How We Work</p>
-          <h2 className="reveal">첫 상담부터 현업 배포까지,<br /><strong>이렇게 진행합니다</strong></h2>
+          <h2 className="reveal">첫 문의부터 현업 배포까지,<br /><strong>이렇게 진행합니다</strong></h2>
           <p className="lead reveal">단계마다 무엇이 나오는지 미리 아실 수 있도록, 진행 과정을 그대로 공개합니다.</p>
           <ol className="steps reveal">
             {STEPS.map((s) => (
@@ -350,8 +350,8 @@ export default function Home() {
             <div className="contact-grid">
               <div className="reveal contact-copy">
                 <p className="overline">Contact</p>
-                <h2>어디서부터 시작할지,<br /><strong>30분이면 정리됩니다</strong></h2>
-                <p className="lead">교육이 먼저인지, 구축이 먼저인지. 무료 상담에서 귀사에 맞는 순서부터 잡아드립니다.</p>
+                <h2>어디서부터 시작할지,<br /><strong>문의로 남겨 주세요</strong></h2>
+                <p className="lead">교육이 먼저인지, 구축이 먼저인지. 남겨 주신 내용을 보고 귀사에 맞는 순서를 회신드립니다.</p>
                 <p className="sla">
                   영업일 1일 내 답변드립니다.{' · '}
                   <a href={`mailto:${SITE.email}`} style={{ textDecoration: 'underline', textUnderlineOffset: 3 }}>{SITE.email}</a>

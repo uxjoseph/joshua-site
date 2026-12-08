@@ -109,7 +109,7 @@ export function ContactForm() {
         <span>개인정보 수집·이용에 동의합니다 <span className="req">(필수)</span></span>
       </label>
       <button type="submit" className="btn btn-primary" disabled={locked}>
-        {status === 'submitting' ? '전송 중…' : status === 'success' ? '전송 완료' : '무료 상담 신청하기'}
+        {status === 'submitting' ? '전송 중…' : status === 'success' ? '전송 완료' : '문의하기'}
       </button>
       <p className={`form-msg ${status === 'success' ? 'ok' : status === 'error' ? 'err' : ''}`} role="status" aria-live="polite">
         {msg}

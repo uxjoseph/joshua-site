@@ -17,8 +17,8 @@ export default function ContactPage() {
             <div className="contact-grid">
               <div className="reveal contact-copy">
                 <p className="overline">Contact</p>
-                <h2>어디서부터 시작할지,<br /><strong>30분이면 정리됩니다</strong></h2>
-                <p className="lead">교육이 먼저인지, 구축이 먼저인지. 무료 상담에서 귀사에 맞는 순서부터 잡아드립니다.</p>
+                <h2>어디서부터 시작할지,<br /><strong>문의로 남겨 주세요</strong></h2>
+                <p className="lead">교육이 먼저인지, 구축이 먼저인지. 남겨 주신 내용을 보고 귀사에 맞는 순서를 회신드립니다.</p>
                 <p className="sla">
                   영업일 1일 내 답변드립니다.{' · '}
                   <a href={`mailto:${SITE.email}`} style={{ textDecoration: 'underline', textUnderlineOffset: 3 }}>{SITE.email}</a>
