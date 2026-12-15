@@ -248,7 +248,7 @@ export default function Home() {
               첫 화면엔 최근 것만, 나머지는 펼쳐서 본다. JS 없이 <details> 로 처리한다. */}
           <div className="live-head reveal">
             <span className="live-dot" aria-hidden="true" />
-            <span>2026 교육·강연 현황</span>
+            <span>교육·강연 현황</span>
             <span className="live-sum">
               진행 중·예정 <strong>{EDU_2026_NEXT.length}건</strong> · 올해 완료 <strong>{EDU_2026_DONE.length + EDU_2026_ONLINE.length}건</strong>
             </span>
@@ -257,12 +257,12 @@ export default function Home() {
             {liveTop.map((e) => <LiveRow key={e.date + e.org + e.title} e={e} />)}
           </ol>
           <details className="live-more">
-            <summary>2026년 전체 {EDU_2026_NEXT.length + EDU_2026_DONE.length + EDU_2026_ONLINE.length}건 보기</summary>
+            <summary>전체 {EDU_2026_NEXT.length + EDU_2026_DONE.length + EDU_2026_ONLINE.length}건 보기</summary>
             <ol className="live-list">
               {liveRest.map((e) => <LiveRow key={e.date + e.org + e.title} e={e} />)}
             </ol>
           </details>
-          <p className="more-orgs">2026년 12월 15일 기준 · 일정이 확정된 건만 실었습니다.</p>
+          <p className="more-orgs">2026년 12월 15일 기준 · 예정 일정은 바뀔 수 있습니다.</p>
           <div className="edu-feature edu-feature-after reveal">
             {eduFeatured.map((e) => (
               <article className="edu-card" key={e.client + e.title}>

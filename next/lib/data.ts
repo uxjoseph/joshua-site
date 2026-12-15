@@ -175,8 +175,13 @@ export interface EduLog {
   status?: 'ongoing' | 'upcoming';
 }
 
+/* 2027년 일정과 날짜 미정 건은 오너 요청(2026-12-15)으로 실었다. 정기 갱신 때 지우지 말 것.
+   날짜가 정해지면 고치고, 끝나면 완료로 옮긴다. */
 export const EDU_2026_NEXT: EduLog[] = [
   { date: '11–12월', org: 'HD현대중공업', title: '사외 생성형 AI 실습교육 · 20회 40시간 정규 과정', status: 'ongoing' },
+  { date: '12.16', org: 'AXYZ Alliance Summit 2026', title: '엔터프라이즈 패널 토크 모더레이터 · AI 운영관리(보안·통제·거버넌스)', status: 'upcoming' },
+  { date: '2027.01.08', org: '영신디엔씨', title: '전사 워크숍 AX 강연', status: 'upcoming' },
+  { date: '일정 협의 중', org: '폴스타오토모티브코리아', title: '팀 AI 역량 교육 · 8시간', status: 'upcoming' },
 ];
 
 export const EDU_2026_DONE: EduLog[] = [
@@ -264,6 +269,8 @@ export const EDU_LOGO: Record<string, string> = {
   '신한은행': '/logos/shinhan.svg',
   '크래프톤': '/logos/edu/krafton.svg',
   'MKYU': '/logos/edu/mkyu.png',
+  'AXYZ Alliance Summit 2026': '/logos/edu/axyz.svg',
+  '폴스타오토모티브코리아': '/logos/edu/polestar.svg',
   'HD현대중공업': '/logos/edu/hdhhi.svg',
   '엘리스그룹 이어드림스쿨': '/logos/edu/elice.png',
   '텔레칩스': '/logos/edu/telechips.svg',
@@ -315,6 +322,7 @@ export const EDU_LOGO_W: Record<string, number> = {
   '/logos/edu/aisummit.png': 90,
   '/logos/edu/aladin.png': 57,
   '/logos/edu/asan.png': 107,
+  '/logos/edu/axyz.svg': 101,
   '/logos/edu/class101.svg': 118,
   '/logos/edu/claude.svg': 103,
   '/logos/edu/cnu.png': 78,
@@ -347,6 +355,7 @@ export const EDU_LOGO_W: Record<string, number> = {
   '/logos/edu/moel.png': 91,
   '/logos/edu/mysuni.png': 89,
   '/logos/edu/nurimedia.svg': 100,
+  '/logos/edu/polestar.svg': 98,
   '/logos/edu/respace.png': 118,
   '/logos/edu/samsungfin.png': 76,
   '/logos/edu/samsunglife.png': 90,

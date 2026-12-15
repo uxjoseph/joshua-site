@@ -299,7 +299,7 @@ export default function EducationPage() {
               </div>
             ))}
           </div>
-          <p className="more-orgs reveal">2026년 12월 15일 기준 · 일정이 확정된 건만 실었습니다.</p>
+          <p className="more-orgs reveal">2026년 12월 15일 기준 · 예정 일정은 바뀔 수 있습니다.</p>
         </div>
       </section>
 
