@@ -243,6 +243,7 @@ export const EDU_2026_ONLINE: EduLog[] = [
   { date: '온라인', org: '휴넷', title: 'Claude Cowork로 시작하는 바이브 워킹 입문' },
   { date: '온라인', org: '한국능률협회', title: '직장인과 리더를 위한 클로드 코워크 활용법' },
   { date: '온라인', org: '클래스101', title: '2시간 업무 자동화 소수정예 클래스' },
+  { date: '온라인', org: '패스트캠퍼스', title: '바이브코딩으로 시작하는 1인 비즈니스 가이드' },
   { date: '온라인', org: '알라딘 아카데미', title: '클로드 코드와 일상 자동화' },
 ];
 
@@ -300,6 +301,7 @@ export const EDU_LOGO: Record<string, string> = {
   '휴넷': '/logos/edu/hunet.svg',
   '한국능률협회': '/logos/edu/kma.svg',
   '클래스101': '/logos/edu/class101.svg',
+  '패스트캠퍼스': '/logos/edu/fastcampus.svg',
   '알라딘 아카데미': '/logos/edu/aladin.png',
   'SK아카데미': '/logos/sk.svg',
   'LG인화원': '/logos/lg.svg',
@@ -322,6 +324,7 @@ export const EDU_LOGO_W: Record<string, number> = {
   '/logos/edu/elice.png': 83,
   '/logos/edu/etnews.svg': 118,
   '/logos/edu/etri.svg': 78,
+  '/logos/edu/fastcampus.svg': 118,
   '/logos/edu/flow.svg': 89,
   '/logos/edu/gangnam.png': 71,
   '/logos/edu/gccei.png': 104,
