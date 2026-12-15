@@ -195,6 +195,7 @@ export const EDU_2026_DONE: EduLog[] = [
   { date: '10월', org: 'LG인화원', title: 'LG그룹 임원교육 EnDP · AI for Company' },
   { date: '09–10월', org: '한국엔젤투자협회', title: '강남구 초기창업자 AX 창업가 과정 · 6주' },
   { date: '09.17', org: '글로벌 스타트업 센터', title: '외국인 창업가 대상 AI 워크숍' },
+  { date: '09.12', org: 'AI 컨닝데이', title: 'AI에게 정복당하지 않고 정복하는 방법' },
   { date: '09.07·11', org: '고용노동부 미래내일 일경험', title: '리모트 인턴십 AI 활용력 특강 · 대학생 108명' },
   { date: '09.03', org: 'KB금융그룹', title: 'CIO·IT 경영진 대상 AI 특강' },
   { date: '09.01', org: '아산나눔재단', title: '전 직원 AX 실습 워크숍' },
