@@ -167,7 +167,7 @@ export const EDUCATION: Education[] = [
 ];
 
 /* 2026년 교육·강연 이력. hello@joshua.site 메일(일정 확정·교안 전달·강사료 정산 기록)로 확인한 건만 싣는다.
-   금액·에이전시·담당자 정보는 싣지 않는다. 최종 확인 2026-12-01. */
+   금액·에이전시·담당자 정보는 싣지 않는다. 최종 확인 2026-12-15. */
 export interface EduLog {
   date: string; // MM.DD, 기간이면 MM.DD–MM.DD, 날짜 미상이면 MM월
   org: string;
@@ -177,12 +177,13 @@ export interface EduLog {
 
 export const EDU_2026_NEXT: EduLog[] = [
   { date: '11–12월', org: 'HD현대중공업', title: '사외 생성형 AI 실습교육 · 20회 40시간 정규 과정', status: 'ongoing' },
-  { date: '12.03', org: '텔레칩스', title: '임직원 명사특강 · 해커톤 이후 AI를 실무로 연결하기', status: 'upcoming' },
-  { date: '12.04', org: '신한금융그룹', title: '그룹 AX 컨퍼런스 강연', status: 'upcoming' },
-  { date: '12.10', org: 'COMEUP 2026', title: 'Future Talk · AI를 도입했는데 왜 회사는 그대로일까', status: 'upcoming' },
 ];
 
 export const EDU_2026_DONE: EduLog[] = [
+  { date: '12.10', org: 'COMEUP 2026', title: 'Future Talk · AI를 도입했는데 왜 회사는 그대로일까' },
+  { date: '12.04', org: '신한금융그룹', title: '그룹 AX 컨퍼런스 강연' },
+  { date: '12.03', org: '텔레칩스', title: '임직원 명사특강 · 해커톤 이후 AI를 실무로 연결하기' },
+  { date: '12.03', org: '하나은행 리포랩', title: '리포랩 3기 데모데이 사회' },
   { date: '11.27', org: '엘리스그룹 이어드림스쿨', title: 'AI 분석·개발 교육생 대상 현직자 특강' },
   { date: '11.24–25', org: 'LG전자 UX연구소', title: '디자이너를 위한 AI 디자인 워크숍 2일 과정' },
   { date: '11.18', org: '연세대학교', title: 'AI 리더십 최고위과정 6기 · AI 네이티브가 되는 방법' },
